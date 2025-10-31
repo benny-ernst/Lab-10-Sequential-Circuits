@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/byte_memory.v,1761925293,verilog,,C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/d_latch.v,,byte_memory,,,,,,,,
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/d_latch.v,1761923968,verilog,,C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/memory_system.v,,d_latch,,,,,,,,
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/memory_system.v,1761926979,verilog,,C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/top.v,,memory_system,,,,,,,,
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/Lab-10-Sequential-Circuits.srcs/sources_1/new/top.v,1761927094,verilog,,C:/Users/ECE230_46/Lab-10-Sequential-Circuits/test.v,,top,,,,,,,,
+C:/Users/ECE230_46/Lab-10-Sequential-Circuits/test.v,1761922729,verilog,,,,test,,,,,,,,
